@@ -1,0 +1,15 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>SK International School | Fee Manager</title>
+<link rel="stylesheet" href="css/style.css">
+</head><body>
+<div id="login" class="login"><div class="login-card"><img id="loginLogo" alt="SK School logo"><h1>SK INTERNATIONAL SCHOOL</h1><p>Pappampatti · Fee Management</p>
+<div class="field"><label>LOGIN AS</label><select id="role" onchange="roleChanged()"><option value="master">Master Admin</option><option value="teacher">Class Teacher (view only)</option></select></div>
+<div class="field hidden" id="teacherField"><label>MY CLASS</label><select id="teacherAcc"></select></div>
+<div class="field"><label>PASSWORD</label><input id="password" type="password" placeholder="Enter demo password"></div>
+<button onclick="login()">Login to Fee Manager</button><p class="hint">Prototype demo passwords: Master Admin <b>master123</b> · Class teachers: Std 8-A <b>teacher8a</b>, Std 6-B <b>teacher6b</b>, Std 10-C <b>teacher10c</b><br>Change these before any real deployment.</p><div id="loginError" style="color:#c51c2a;font-size:12px"></div></div></div>
+<div id="app" class="app hidden"><aside class="sidebar"><div class="brand"><img id="sideLogo" alt="School logo"><b>SK INTERNATIONAL SCHOOL<small>Pappampatti · Fee Manager</small></b></div><div class="nav" id="nav"></div></aside>
+<main class="main"><header class="top"><strong id="pageTitle">Dashboard</strong><div class="user"><span id="roleLabel"></span> &nbsp;·&nbsp; <button class="secondary" onclick="logout()">Logout</button></div></header><div class="content" id="content"></div></main></div>
+<div id="modal" class="modal hidden" onclick="if(event.target===this)closeModal()"><div class="modal-card" id="modalCard"></div></div><div id="toast" class="toast hidden"></div>
+<script src="js/script.js"></script>
+</body></html>
